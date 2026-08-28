@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle Contour Line for "Topograph" feel -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.3"
+        android:pathData="M25,65 C35,50 50,80 65,65 S80,50 90,65" />
+
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:strokeAlpha="0.2"
+        android:pathData="M20,75 C30,60 45,90 60,75 S75,60 85,75" />
+
+    <!-- Direct Lines to Targets -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 L38,38 M54,54 L72,42 M54,54 L54,78" />
+
+    <!-- User Location (Center) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-6,0a6,6 0 1,1 12,0a6,6 0 1,1 -12,0" />
+
+    <!-- Target Points -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M38,38m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M72,42m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M54,78m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+
+</vector>
